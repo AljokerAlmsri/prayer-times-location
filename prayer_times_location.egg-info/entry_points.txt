@@ -1,0 +1,2 @@
+[console_scripts]
+prayer-times = prayer_times_lib.cli:main

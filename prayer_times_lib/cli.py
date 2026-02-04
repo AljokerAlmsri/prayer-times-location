@@ -1,5 +1,9 @@
-from prayer_times_lib.locator import get_current_location
-from prayer_times_lib.api import get_prayer_times
+try:
+    from .locator import get_current_location
+    from .api import get_prayer_times
+except ImportError:
+    from prayer_times_lib.locator import get_current_location
+    from prayer_times_lib.api import get_prayer_times
 
 def main():
     print("--- Islamic Prayer Times Finder ---")

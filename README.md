@@ -7,7 +7,7 @@ A Python library to fetch accurate Islamic prayer times based on the user's curr
 - **Automatic Location Detection**: Uses IP address to determine the user's latitude and longitude.
 - **User Permission**: Explicitly asks the user for permission before accessing location data.
 - **Accurate Prayer Times**: Integrates with the Aladhan API to provide precise prayer times for Fajr, Sunrise, Dhuhr, Asr, Maghrib, and Isha.
-- **Easy to Use**: Simple Python interface for quick integration into other projects.
+- **Easy to Use**: Installable as a Python package and runnable via a single command-line interface.
 
 ## Installation
 
@@ -18,18 +18,19 @@ A Python library to fetch accurate Islamic prayer times based on the user's curr
     cd prayer-times-location
     ```
 
-2.  **Install dependencies**:
+2.  **Install the package**:
 
     ```bash
-    pip install -r requirements.txt
+    pip install .
     ```
+    This will install the `prayer-times-location` package and make the `prayer-times` command available globally.
 
 ## Usage
 
-To run the application and get prayer times for your current location, execute the `main.py` file:
+To run the application and get prayer times for your current location, simply execute the `prayer-times` command in your terminal:
 
 ```bash
-python main.py
+prayer-times
 ```
 
 The application will prompt you to allow location access. Type `y` and press Enter to proceed.
